@@ -45,8 +45,8 @@ def initialize_particles():
     dm_pos = np.column_stack([orbs_dm.x(), orbs_dm.y(), orbs_dm.z()])
     dm_vel = np.column_stack([orbs_dm.vx(), orbs_dm.vy(), orbs_dm.vz()])
 
-    particles["stars"]["pos"] = stars_pos
-    particles["stars"]["vel"] = stars_vel
+    particles["stars"]["pos"][:] = stars_pos
+    particles["stars"]["vel"][:] = stars_vel
 
-    particles["dm"]["pos"] = dm_pos
-    particles["dm"]["vel"] = dm_vel
+    particles["dm"]["pos"][:] = dm_pos
+    particles["dm"]["vel"][:] = dm_vel
