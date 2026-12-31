@@ -18,4 +18,6 @@ A self-gravitating n-body simulation of dwarf galaxies, using Self Consistent Fi
 - Initialize.py: Particle position and velocity distribution
 - Particle_data.py: Data architecture for parameters and particle arrays
 - SCF_coefficients.py: Computes SCF coefficients from particle data
-- Static render: plotly visual of distribution
+- Static_render.py: plotly visual of distribution
+- KDK_v1.py: version one of the Kick-Drift-Kick simulator.
+- Diagnostics.py: Numerical diagnostics created during the development of KDKv1.
